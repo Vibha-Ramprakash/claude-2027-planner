@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>My 2027 planner, built with Claude · free template</title>
+<meta name="description" content="A free 2027 planner template built with Claude: goals with pictures, a week calendar you type into, a meal plan, workouts, habits and a life wheel. Plus the exact prompts to build your own.">
+<meta property="og:title" content="My 2027 planner, built with Claude · free template">
+<meta property="og:description" content="Goals, a week you type into, meal plan, workouts, habits and a life wheel. Free template + the prompts to build your own.">
+<meta property="og:image" content="https://vibha-ramprakash.github.io/claude-2027-planner/img/home.jpg">
+<meta name="theme-color" content="#1d1550">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&family=Doto:wght@900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#120d33;--bg2:#2a1f78;--hi:#b9c8ff;--acc:#8f7bff;--card:rgba(255,255,255,.08);--line:rgba(255,255,255,.18);--soft:#c9c6ee;--warm:#ffb38a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;color:#fff;font:400 17px/1.6 Outfit,system-ui,sans-serif;background:radial-gradient(1200px 700px at 80% -10%,#5b47d6 0,transparent 60%),radial-gradient(900px 600px at -10% 30%,#2f6bd8 0,transparent 55%),linear-gradient(180deg,var(--bg2),var(--bg) 60%);background-attachment:fixed;-webkit-font-smoothing:antialiased}
+.wrap{max-width:780px;margin:0 auto;padding:0 20px}
+a{color:var(--hi)}
+.dot{font-family:Doto,Outfit,monospace;font-weight:900;font-variation-settings:"ROND" 100}
+header{padding:54px 0 18px;text-align:center}
+.kick{display:inline-flex;gap:8px;align-items:center;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(12px);padding:6px 14px;border-radius:999px;font-size:13px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.kick i{width:8px;height:8px;border-radius:50%;background:var(--warm);box-shadow:0 0 12px var(--warm)}
+h1{font-size:clamp(40px,9vw,70px);line-height:1;letter-spacing:-.03em;margin:18px 0 14px;font-weight:600}
+h1 .dot{display:block;font-size:1.25em;letter-spacing:.02em;text-shadow:0 0 24px rgba(255,255,255,.7)}
+.lede{color:var(--soft);font-size:19px;max-width:34em;margin:0 auto}
+.shot{margin:28px 0 8px;border-radius:22px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px rgba(0,0,0,.45),0 0 60px rgba(143,123,255,.35)}
+.shot img{display:block;width:100%;height:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;background:linear-gradient(135deg,#fff,#dfe5ff);color:#1d1550;font-weight:600;font-size:18px;padding:15px 26px;border-radius:999px;text-decoration:none;box-shadow:0 0 30px rgba(185,200,255,.55);border:0;cursor:pointer;font-family:inherit}
+.btn:hover{transform:translateY(-1px)}.btn:focus-visible{outline:3px solid var(--warm);outline-offset:3px}
+.ghost{background:var(--card);color:#fff;border:1px solid var(--line);box-shadow:none;font-size:15px;padding:9px 16px}
+.cta{text-align:center;margin:26px 0 6px}
+.cta small{display:block;color:var(--soft);margin-top:10px;font-size:14px}
+section{margin:56px 0}
+h2{font-size:30px;letter-spacing:-.02em;margin:0 0 6px;font-weight:600}
+h2 .n{font-family:Doto,monospace;color:var(--warm);margin-right:10px}
+.sub{color:var(--soft);margin:0 0 20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 22px;backdrop-filter:blur(14px);margin:14px 0}
+.card h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.card p{margin:0;color:var(--soft)}
+ol.steps{list-style:none;padding:0;margin:0;counter-reset:s}
+ol.steps li{counter-increment:s;position:relative;padding:0 0 18px 52px}
+ol.steps li::before{content:counter(s);position:absolute;left:0;top:-2px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-family:Doto,monospace;font-weight:900;background:linear-gradient(135deg,#fff,var(--hi));color:#1d1550;box-shadow:0 0 18px rgba(185,200,255,.6)}
+ol.steps b{display:block;font-weight:600}
+ol.steps span{color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.grid figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.grid img{display:block;width:100%;height:auto}
+.grid figcaption{padding:10px 14px;font-size:15px;color:var(--soft)}
+.prompt{position:relative;background:rgba(10,8,30,.55);border:1px solid var(--line);border-radius:16px;margin:10px 0 0}
+.prompt pre{margin:0;padding:54px 18px 16px;white-space:pre-wrap;font:400 15px/1.55 ui-monospace,Menlo,monospace;color:#eef}
+.prompt .copy{position:absolute;top:10px;right:10px}
+.tag{display:inline-block;font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--warm);font-weight:600;margin-bottom:4px}
+.tips li{margin:6px 0;color:var(--soft)}.tips b{color:#fff;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:60px;padding:26px 0 50px;color:var(--soft);font-size:15px;text-align:center}
+@media(max-width:620px){.grid{grid-template-columns:1fr}h2{font-size:25px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <span class="kick"><i></i>Free template</span>
+  <h1>My <span class="dot">2027</span> planner, built with Claude</h1>
+  <p class="lede">Goals with pictures, a week you just type into, a meal plan, proper workouts, habits that glow and a life wheel. All in one tab.</p>
+  <div class="shot"><img src="img/home.jpg" alt="The 2027 planner home page: a glowing 2027 collage, a countdown and big goals" width="1200" height="723"></div>
+  <div class="cta"><a class="btn" href="planner-template.html">✦ Open the planner</a> <a class="btn ghost" href="planner-template.html" download style="margin-left:6px">⬇ Download</a><small>One file. Works in any browser, best on a laptop. Free.</small></div>
+</header>
+
+<section>
+  <h2><span class="n">1</span>Use the template in 2 minutes</h2>
+  <p class="sub">No sign-up, no app. Your taps stay saved in your own browser.</p>
+  <ol class="steps">
+    <li><b>Open it (or download it)</b><span>"Open the planner" works straight away. "Download" saves it as one file you double-click to open.</span></li>
+    <li><b>Look around</b><span>It comes filled with sample data so you can see how it looks when it's full.</span></li>
+    <li><b>Tap "Clear sample data" (twice)</b><span>Bottom of the side menu. Now it's empty and it's yours.</span></li>
+    <li><b>Make it yours with Claude</b><span>Upload the file to Claude and paste the prompt below with your own goals.</span></li>
+  </ol>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>I've attached my 2027 planner (an HTML file). Make it mine:
+
+- My name is [name]. My word for 2026 was [word], my word for 2027 is [word].
+- My 2027 goals: [list them, with numbers if you have them].
+- My daily habits: [e.g. 8 glasses of water, 10K steps, 20 pages, journaling].
+- I eat [veg / eggs / everything]. I train [X] times a week.
+
+Keep the design, the glow and every feature. Change the goals, the life wheel areas, the story page and the sample data to match me. Give it back as one HTML file I can open in my browser.</pre></div>
+</section>
+
+<section>
+  <h2><span class="n">2</span>What's inside</h2>
+  <p class="sub">Every page works. Tap, drag, tick.</p>
+  <div class="grid">
+    <figure><img src="img/today.jpg" alt="Today page with water, sleep dial, check-in and habits" loading="lazy" width="1200" height="723"><figcaption><b>Today.</b> Water, sleep dial, steps, reading, mood check-in, a brain dump that sorts itself.</figcaption></figure>
+    <figure><img src="img/week.jpg" alt="Week calendar with coloured time blocks" loading="lazy" width="1200" height="723"><figcaption><b>My week.</b> Type "gym every mon wed fri 7am" and it lands on the calendar. Drag to move.</figcaption></figure>
+    <figure><img src="img/food.jpg" alt="Meal plan for the week with a shopping list" loading="lazy" width="1200" height="723"><figcaption><b>Food.</b> One tap plans 28 meals. The shopping list builds itself.</figcaption></figure>
+    <figure><img src="img/work.jpg" alt="Workout plan with sets and a rest timer" loading="lazy" width="1200" height="723"><figcaption><b>Workouts.</b> A 4-day plan, set bubbles, a rest timer and your weights.</figcaption></figure>
+  </div>
+  <div class="card" style="margin-top:14px"><p>Plus: goals with pictures, 4 chapters for the year, a life wheel that tells you where to start, a "year in pixels" and a 2026 → 2027 story page. 5 colour themes on the palette button.</p></div>
+</section>
+
+<section>
+  <h2><span class="n">3</span>Or build your own from scratch</h2>
+  <p class="sub">These are the prompts, in order. Paste them into Claude one at a time.</p>
+
+  <span class="tag">Prompt 1 · the interview</span>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>I want to plan 2027 properly. Interview me first, one question at a time, before you build anything.
+
+Ask me about: what I'm proud of from 2026, what drained me, my one word for 2026 and for 2027, my big goals (work, money, body, mind, love, travel, learning), my daily habits, and what I'll do differently.
+
+Keep the questions short and friendly. When you have enough, summarise my answers back to me.</pre></div>
+
+  <span class="tag" style="margin-top:18px">Prompt 2 · build it</span>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>Now build my 2027 dashboard as one interactive page.
+
+Pages: My 2027 (a collage of my goals, a countdown, my word, a quote), Today (habit trackers I can tap), Goals (one card per goal), Chapters (the year split into 4 chapters, Jan–Mar etc., with milestones), Life wheel (rate each area 1–10) and My story (2026 → 2027).
+
+Make it feel glowing and whimsical: frosted glass cards, soft glow, dotted numbers, little sounds and sparkles when I tick things. Save everything I tap so it's still there tomorrow.</pre></div>
+
+  <span class="tag" style="margin-top:18px">Prompt 3 · my week, food and workouts</span>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>Add three pages:
+
+1. My week: a real calendar from 6am to 11pm. I type things like I'd say them ("gym every mon wed fri 7am", "dentist tue 4pm") and they land on the right days. Tap to tick, drag to move.
+2. Food: a weekly meal plan (breakfast, lunch, snack, dinner). A "plan my week for me" button, tap any meal to swap it, and a shopping list that builds itself. I eat [veg / eggs / everything].
+3. Workouts: a [3/4]-day plan with sets I tap off, a rest timer that starts after each set, and a place to log my weights.
+
+Also add to Today: a "clear your head" box, a mood + energy check-in, habit streaks and one line a day.</pre></div>
+
+  <span class="tag" style="margin-top:18px">Prompt 4 · colours</span>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>Give every card its own colour glow, and add a palette button with 4–5 colour themes I can switch between (for example ultraviolet, midnight, light blue, stone, rose). Keep it readable.</pre></div>
+
+  <span class="tag" style="margin-top:18px">Prompt 5 · see it full</span>
+  <div class="prompt"><button class="btn ghost copy" data-copy>Copy</button><pre>Fill it with about 6 weeks of sample data so I can see how it looks when it's full. Add a "Clear sample data" button that brings back my real data.</pre></div>
+</section>
+
+<section>
+  <h2><span class="n">4</span>Little tips</h2>
+  <ul class="tips">
+    <li><b>Add your own photos:</b> ask Claude "put this photo on my travel goal" and attach it.</li>
+    <li><b>It's private:</b> the template saves only in your browser. Nothing is sent anywhere.</li>
+    <li><b>Use it daily:</b> pin the tab. Tick Today in the morning, plan My week on Sunday.</li>
+    <li><b>Something broke?</b> Tell Claude exactly what you tapped and what happened. It fixes it fast.</li>
+  </ul>
+</section>
+
+<footer>Made by <a href="https://www.instagram.com/vibha.in.progress/">@vibha.in.progress</a> with Claude. Free to use for yourself, not for resale.</footer>
+</div>
+<script>
+document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const t=b.parentElement.querySelector('pre').innerText;try{await navigator.clipboard.writeText(t);b.textContent='Copied ✓'}catch(e){const r=document.createRange();r.selectNodeContents(b.parentElement.querySelector('pre'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='Press ⌘C'}setTimeout(()=>b.textContent='Copy',1800)}));
+</script>
+</body>
+</html>
